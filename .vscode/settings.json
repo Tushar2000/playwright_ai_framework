@@ -1,0 +1,6 @@
+{
+    "python.terminal.useEnvFile": true,
+    "editor.inlineSuggest.enabled": false,
+  //"editor.parameterHints.enabled": false,
+  "github.copilot.inlineSuggest.enable": false
+}
