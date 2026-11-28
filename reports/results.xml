@@ -1,0 +1,18 @@
+<testsuites id="" name="" tests="2" failures="0" skipped="0" errors="0" time="2.9459880000000003">
+<testsuite name="api\items-crud.spec.ts" timestamp="2026-11-28T15:20:43.380Z" hostname="chromium" tests="1" failures="0" skipped="0" time="0.088" errors="0">
+<testcase name="Items API Tests › CRUD - Create, read, update, and delete an item @master @regression @api" classname="api\items-crud.spec.ts" time="0.088">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+</testcase>
+</testsuite>
+<testsuite name="web\user-login-checkout-flow.spec.ts" timestamp="2026-11-28T15:20:43.380Z" hostname="chromium" tests="1" failures="0" skipped="0" time="2.035" errors="0">
+<testcase name="User login and checkout flow @master @sanity @regression @web @end-to-end" classname="web\user-login-checkout-flow.spec.ts" time="2.035">
+<system-out>
+<![CDATA[Sauce Demo login and checkout flow completed successfully.
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

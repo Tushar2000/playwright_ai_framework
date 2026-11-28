@@ -16,11 +16,11 @@ export class CartPage {
   }
 
   /**
-   * Returns visible product names in the cart.
-   * @returns Product names in display order
+   * Returns the product-name locators for cart assertions.
+   * @returns Locator for product names in display order
    */
-  async getProductNames(): Promise<string[]> {
-    return this.productNames.allTextContents();
+  getProductNames(): Locator {
+    return this.productNames;
   }
 
   /**

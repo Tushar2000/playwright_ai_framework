@@ -18,11 +18,11 @@ export class CheckoutCompletePage {
   }
 
   /**
-   * Checks whether the order confirmation is displayed.
-   * @returns True when the confirmation heading is visible
+   * Returns the order confirmation heading locator for page assertions.
+   * @returns Locator for the confirmation heading
    */
-  async isOrderComplete(): Promise<boolean> {
-    return this.confirmationHeading.isVisible();
+  getConfirmationHeading(): Locator {
+    return this.confirmationHeading;
   }
 
   /**

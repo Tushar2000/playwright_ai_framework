@@ -30,7 +30,7 @@ test('User login and checkout flow @master @sanity @regression @web @end-to-end'
 
   await test.step('1) Log in and verify the product inventory', async () => {
     await loginPage.login(username, password);
-    await expect(inventoryPage.isInventoryPageExists()).resolves.toBeTruthy();
+    await expect(inventoryPage.getProductsHeading()).toBeVisible();
   });
 
   await test.step('2) Add two products to the cart', async () => {
@@ -39,7 +39,7 @@ test('User login and checkout flow @master @sanity @regression @web @end-to-end'
   });
 
   await test.step('3) Verify cart products and continue to checkout', async () => {
-    await expect(cartPage.getProductNames()).resolves.toEqual(cartProducts);
+    await expect(cartPage.getProductNames()).toHaveText(cartProducts);
     await cartPage.checkout();
   });
 
@@ -58,7 +58,7 @@ test('User login and checkout flow @master @sanity @regression @web @end-to-end'
   });
 
   await test.step('7) Verify the order confirmation screen', async () => {
-    await expect(checkoutCompletePage.isOrderComplete()).resolves.toBeTruthy();
+    await expect(checkoutCompletePage.getConfirmationHeading()).toBeVisible();
   });
 
   await test.step('8) Download and verify the order PDF', async () => {
@@ -70,7 +70,7 @@ test('User login and checkout flow @master @sanity @regression @web @end-to-end'
 
   await test.step('9) Return home and verify the product inventory', async () => {
     await checkoutCompletePage.backHome();
-    await expect(inventoryPage.isInventoryPageExists()).resolves.toBeTruthy();
+    await expect(inventoryPage.getProductsHeading()).toBeVisible();
   });
 
   console.log('Sauce Demo login and checkout flow completed successfully.');

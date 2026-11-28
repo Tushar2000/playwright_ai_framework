@@ -20,11 +20,11 @@ export class InventoryPage {
   }
 
   /**
-   * Checks whether the products inventory is displayed.
-   * @returns True when the products heading is visible
+   * Returns the products heading locator for page assertions.
+   * @returns Locator for the products heading
    */
-  async isInventoryPageExists(): Promise<boolean> {
-    return this.productsHeading.isVisible();
+  getProductsHeading(): Locator {
+    return this.productsHeading;
   }
 
   /**
