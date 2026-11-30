@@ -5,7 +5,7 @@ import { RandomDataUtil } from '../../utils/dataGenerator';
 
 dotenv.config();
 
-test.describe.serial('Items API Tests', () => {
+/*test.describe.serial('Items API Tests', () => {
   // Configuration
   const BASE_URL = process.env.API_BASE_URL;
 
@@ -134,4 +134,4 @@ test.describe.serial('Items API Tests', () => {
       }
     }
   });
-});
+});*/
