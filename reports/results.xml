@@ -1,14 +1,37 @@
-<testsuites id="" name="" tests="2" failures="0" skipped="0" errors="0" time="2.9459880000000003">
-<testsuite name="api\items-crud.spec.ts" timestamp="2026-11-28T15:20:43.380Z" hostname="chromium" tests="1" failures="0" skipped="0" time="0.088" errors="0">
-<testcase name="Items API Tests › CRUD - Create, read, update, and delete an item @master @regression @api" classname="api\items-crud.spec.ts" time="0.088">
+<testsuites id="" name="" tests="2" failures="0" skipped="0" errors="1" time="3.9459570000000004">
+<testsuite name="api\items-crud.spec.ts" timestamp="2026-11-30T11:50:07.091Z" hostname="chromium" tests="1" failures="0" skipped="0" time="0.051" errors="1">
+<testcase name="Items API Tests › CRUD - Create, read, update, and delete an item @master @regression @api" classname="api\items-crud.spec.ts" time="0.051">
 <properties>
 <property name="serial" value="">
 </property>
 </properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\api-items-crud-Items-API-T-29a0c--item-master-regression-api-chromium\error-context.md]]
+]]>
+</system-out>
+<error message="apiRequestContext.get: connect ECONNREFUSED ::1:3000" type="AggregateError">
+<![CDATA[  [chromium] › api\items-crud.spec.ts:16:3 › Items API Tests › CRUD - Create, read, update, and delete an item @master @regression @api › GET - Retrieve all items 
+
+    AggregateError: apiRequestContext.get: connect ECONNREFUSED ::1:3000
+    connect ECONNREFUSED 127.0.0.1:3000
+    Call log:
+      - → GET http://localhost:3000/items
+        - user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36
+        - accept: */*
+        - accept-encoding: gzip,deflate,br
+
+        at apiRequestContext.get: connect ECONNREFUSED ::1:3000
+        at C:\Users\tusha\OneDrive\Pictures\november_practice\playwirght_ai_framework\tests\api\items-crud.spec.ts:25:40
+        at C:\Users\tusha\OneDrive\Pictures\november_practice\playwirght_ai_framework\tests\api\items-crud.spec.ts:24:7
+
+    Error Context: ..\test-results\api-items-crud-Items-API-T-29a0c--item-master-regression-api-chromium\error-context.md
+]]>
+</error>
 </testcase>
 </testsuite>
-<testsuite name="web\user-login-checkout-flow.spec.ts" timestamp="2026-11-28T15:20:43.380Z" hostname="chromium" tests="1" failures="0" skipped="0" time="2.035" errors="0">
-<testcase name="User login and checkout flow @master @sanity @regression @web @end-to-end" classname="web\user-login-checkout-flow.spec.ts" time="2.035">
+<testsuite name="web\user-login-checkout-flow.spec.ts" timestamp="2026-11-30T11:50:07.091Z" hostname="chromium" tests="1" failures="0" skipped="0" time="2.297" errors="0">
+<testcase name="User login and checkout flow @master @sanity @regression @web @end-to-end" classname="web\user-login-checkout-flow.spec.ts" time="2.297">
 <system-out>
 <![CDATA[Sauce Demo login and checkout flow completed successfully.
 ]]>
