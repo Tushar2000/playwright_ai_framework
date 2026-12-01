@@ -1,5 +1,29 @@
 import { defineConfig, devices } from "@playwright/test";
 
+const browserProjects = [
+  {
+    name: "chromium",
+    use: { ...devices["Desktop Chrome"] },
+  },
+  {
+    name: "firefox",
+    use: { ...devices["Desktop Firefox"] },
+  },
+  {
+    name: "webkit",
+    use: { ...devices["Desktop Safari"] },
+  },
+];
+
+const selectedBrowser = process.env.PLAYWRIGHT_BROWSER;
+const projects = browserProjects.filter(
+  (project) => project.name === (selectedBrowser ?? "chromium"),
+);
+
+if (selectedBrowser && projects.length === 0) {
+  throw new Error(`Unsupported PLAYWRIGHT_BROWSER: ${selectedBrowser}`);
+}
+
 export default defineConfig({
   timeout: 30 * 1000, //30000 ms(30 secs)
   testDir: "./tests",
@@ -25,20 +49,15 @@ export default defineConfig({
     permissions: ["geolocation"], // Set necessary permissions for geolocation-based tests
   },
   grep: /@master/,
-  projects: [
-    {
-      name: "chromium",
-      use: { ...devices["Desktop Chrome"] },
-    },
-    /*
-    {
-      name: 'firefox',
-      use: { ...devices['Desktop Firefox'] },
-    },
-    {
-      name: 'webkit',
-      use: { ...devices['Desktop Safari'] },
-    }
-    */
-  ],
+  projects,
+  /*
+  {
+    name: 'firefox',
+    use: { ...devices['Desktop Firefox'] },
+  },
+  {
+    name: 'webkit',
+    use: { ...devices['Desktop Safari'] },
+  }
+  */
 });

@@ -1,0 +1,1 @@
+Sauce Demo login and checkout flow completed successfully.

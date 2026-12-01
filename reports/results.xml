@@ -1,6 +1,6 @@
-<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="3.353126">
-<testsuite name="web\user-login-checkout-flow.spec.ts" timestamp="2026-11-30T12:16:34.204Z" hostname="chromium" tests="1" failures="0" skipped="0" time="2.19" errors="0">
-<testcase name="User login and checkout flow @master @sanity @regression @web @end-to-end" classname="web\user-login-checkout-flow.spec.ts" time="2.19">
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="6.608465">
+<testsuite name="web\user-login-checkout-flow.spec.ts" timestamp="2026-12-01T11:18:14.515Z" hostname="chromium" tests="1" failures="0" skipped="0" time="5.264" errors="0">
+<testcase name="User login and checkout flow @master @sanity @regression @web @end-to-end" classname="web\user-login-checkout-flow.spec.ts" time="5.264">
 <system-out>
 <![CDATA[Sauce Demo login and checkout flow completed successfully.
 ]]>
